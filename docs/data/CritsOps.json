@@ -5,18 +5,18 @@
         "action_mission": [
             {
                 "action_mission_name": "Asegurar",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Un marcador de objetivo que controla el agente activo está asegurado por tu comando hasta que el comando enemigo asegure ese marcador de objetivo.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, o mientras esté dentro del rango de control de un agente enemigo."
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Un marcador de objetivo que controle el agente activo queda asegurado por tu comando hasta que el comando enemigo asegure ese marcador de objetivo.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, ni mientras esté dentro de la zona de control de un agente enemigo."
             }
         ],
-        "victoy_points": "Al final de cada punto de inflexión después del primero: <ul><li>Si algún marcador objetivo es asegurado por tu comando, obtienes 1 PV.</li></ul> <ul><li>Si tu comando asegura más marcadores objetivos que el de tu oponente, obtienes 1 PV.</li></ul>",
+        "victoy_points": "Al final de cada punto de inflexión después del primero: <ul><li>Si algún marcador de objetivo está asegurado por tu comando, anotas 1 PV.</li><li>Si tu comando tiene más marcadores de objetivo asegurados que el comando de tu oponente, anotas 1 PV.</li></ul>",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 2,
-            "ronda_3": 2,
-            "ronda_4": 2
+                "ronda_1": 0,
+                "ronda_2": 2,
+                "ronda_3": 2,
+                "ronda_4": 2
             }
         ]
     },
@@ -26,18 +26,18 @@
         "action_mission": [
             {
                 "action_mission_name": "Saquear",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Un marcador objetivo que controla el agente activo es saqueado.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, mientras esté dentro del alcance de control de un agente enemigo o si ese marcador de objetivo ya ha sido saqueado durante este punto de inflexión."
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Un marcador de objetivo que controle el agente activo queda saqueado.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, mientras esté dentro de la zona de control de un agente enemigo, o si ese marcador de objetivo ya ha sido saqueado durante este punto de inflexión."
             }
         ],
-        "victoy_points": "Cada vez que un agente amigo realiza la acción de <b>Saqueo</b>, obtienes 1 PV (hasta un máximo de 2 PV por punto de inflexión).",
+        "victoy_points": "Cada vez que un agente amigo realice la acción <b>Saquear</b>, anotas 1 PV (hasta un máximo de 2 PV por punto de inflexión).",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 2,
-            "ronda_3": 2,
-            "ronda_4": 2
+                "ronda_1": 0,
+                "ronda_2": 2,
+                "ronda_3": 2,
+                "ronda_4": 2
             }
         ]
     },
@@ -47,140 +47,141 @@
         "action_mission": [
             {
                 "action_mission_name": "Iniciar transmisión",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Un marcador objetivo que controla el agente activo se transmite hasta el inicio del siguiente punto de inflexión.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, o mientras esté dentro del rango de control de un agente enemigo."
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Un marcador de objetivo que controle el agente activo está transmitiendo hasta el inicio del siguiente punto de inflexión.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, ni mientras esté dentro de la zona de control de un agente enemigo."
             }
         ],
-        "victoy_points": "Al final de cada punto de inflexión después del primero: <ul><li>Si los agentes amigos controlan algún marcador de objetivo transmisor, obtienes 1 PV.</li></ul> <ul><li>Si los agentes amigos controlan más marcadores de objetivo transmisores que los agentes enemigos, obtienes 1 PV.</li></ul>",
+        "victoy_points": "Al final de cada punto de inflexión después del primero: <ul><li>Si agentes amigos controlan algún marcador de objetivo que esté transmitiendo, anotas 1 PV.</li><li>Si agentes amigos controlan más marcadores de objetivo que estén transmitiendo que los agentes enemigos, anotas 1 PV.</li></ul>",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 2,
-            "ronda_3": 2,
-            "ronda_4": 2
+                "ronda_1": 0,
+                "ronda_2": 2,
+                "ronda_3": 2,
+                "ronda_4": 2
             }
         ]
     },
-    "orb": {
+    "align_data_spirits": {
         "id": "4",
-        "name_es": "Orbe",
+        "name_es": "Alinear espíritus de datos",
         "action_mission": [
             {
-                "action_mission_name": "Mover orbe",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Si el agente activo controla el marcador de objetivo que tiene la ficha de Orbe, mueve esa ficha de la siguiente manera: <ul><li>Si el marcador de objetivo central lo tiene, muévelo al marcador de objetivo de cualquier jugador (a tu elección).</li></ul> <ul><li>Si el marcador de objetivo de un jugador lo tiene, muévelo al marcador de objetivo central.</li></ul>",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, mientras esté dentro del rango de control de un agente enemigo o si no controla el marcador de objetivo que tiene la ficha de Orbe."
+                "action_mission_name": "Convertir espíritu de datos",
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "<ul><li>Un marcador de objetivo que controle el agente activo y que esté alineado con tu oponente deja de estar alineado.</li><li>Alternativamente, un marcador de objetivo que controle el agente activo y que no esté alineado queda alineado con tu comando durante ese punto de inflexión.</li></ul>",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, ni mientras esté dentro de la zona de control de un agente enemigo."
             }
         ],
-        "aditional_rules": "Al comienzo de la batalla, el marcador de objetivo central tiene la ficha de Orbe.",
-        "victoy_points": "Al final de cada punto de inflexión después del primero, por cada marcador de objetivo que controlen los operativos amigos que no tenga la ficha de Orbe, obtienes 1 PV.",
+        "aditional_rules": "En el paso de preparación de cada punto de inflexión después del primero, cada marcador de objetivo controlado por agentes amigos queda alineado con tu comando durante este punto de inflexión.",
+        "victoy_points": "Al final de cada punto de inflexión después del primero, por cada marcador de objetivo que esté alineado con tu comando, anotas 1 PV. No puedes anotar más de 2 PV con esta operación por punto de inflexión.",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 2,
-            "ronda_3": 2,
-            "ronda_4": 2
+                "ronda_1": 0,
+                "ronda_2": 2,
+                "ronda_3": 2,
+                "ronda_4": 2
             }
         ]
     },
-    "stake_claim": {
+    "sacred_ground": {
         "id": "5",
-        "name_es": "Reclamo de participación",
-        "action_mission": [],
-        "aditional_rules": "Al comienzo de la fase de <b>Gambitos estratégicos</b> después de la primera, comenzando con el jugador con la iniciativa, cada jugador debe seleccionar un marcador de objetivo y una de las siguientes reclamaciones para ese punto de inflexión: <ul><li>Los agentes amigos controlarán ese marcador objetivo al final de este punto de inflexión.</li></ul> <ul><li>Los agentes enemigos no disputarán ese marcador objetivo al final de este punto de inflexión.</li></ul> <ul><li>Cada jugador no puede seleccionar cada marcador de objetivo más de una vez por batalla (por lo que debe seleccionar cada marcador de objetivo una vez durante la batalla).</li></ul>",
-        "victoy_points": "Al final de cada punto de inflexión, después del primero: <ul><li>Si los agentes amigos controlan más marcadores de objetivo que los agentes enemigos, obtienes 1 PV.</li></ul> <ul><li>Si la afirmación seleccionada es verdadera, obtendrás 1 PV.</li></ul>",
+        "name_es": "Tierra sagrada",
+        "action_mission": [
+            {
+                "action_mission_name": "Profanar",
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Un marcador de objetivo que controle el agente activo y que esté consagrado por agentes enemigos deja de estar consagrado.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, si un agente enemigo disputa ese marcador, o mientras esté dentro de la zona de control de un agente enemigo."
+            }
+        ],
+        "aditional_rules": "Al final de cada punto de inflexión después del primero, cada marcador de objetivo que controlen agentes amigos y que no esté consagrado pasa a estar consagrado por agentes amigos.",
+        "victoy_points": "<ul><li>Al final de cada punto de inflexión, después de consagrar los marcadores de objetivo, anotas 1 PV por cada marcador de objetivo que controlen agentes amigos y que esté consagrado por agentes amigos.</li><li>Cada vez que un agente amigo realice la acción <b>Profanar</b>, anotas 1 PV.</li></ul>",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 2,
-            "ronda_3": 2,
-            "ronda_4": 2
+                "ronda_1": 0,
+                "ronda_2": 3,
+                "ronda_3": 6,
+                "ronda_4": 6
             }
         ]
     },
-    "energy_cells": {
+    "key_extraction": {
         "id": "6",
-        "name_es": "Celdas de energia",
-        "action_mission": [],
-        "aditional_rules": "Los agentes pueden realizar la acción <b>Recoger marcador</b> en cada marcador de objetivo en los siguientes puntos de inflexión: <ul><li><b>2</b>, pero debes gastar <b>2PA adicionales</b> (esa acción no puede ser gratuita y su PA no se puede reducir).</li></ul> <ul><li><b>3</b>, pero debes gastar <b>1PA adicional</b> (esa acción no puede ser gratuita y su PA no se puede reducir).</li></ul> <ul><li><b>4</b> (como de costumbre).</li></ul> <ul><li>Siempre que un agente lleve un marcador de objetivo, dicho agente no podrá ser retirado y colocado nuevamente a más de 6\" de distancia.</li></ul>",
-        "victoy_points": "<ul><li>Al final de cada punto de inflexión después del primero, si los agentes amigos controlan más marcadores de objetivo que los agentes enemigos, obtienes 1 PV.</li></ul> <ul><li>Al final de la batalla, por cada marcador de objetivo que lleven los agentes amigos, obtienes 1 PV.</li></ul>",
+        "name_es": "Extracción de llave",
+        "action_mission": [
+            {
+                "action_mission_name": "Extraer llave",
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Si el agente activo controla el marcador de objetivo de tu oponente, ahora porta tu marcador de misión Llave. Los agentes amigos pueden realizar la acción <b>Recoger marcador</b> sobre tu marcador de misión Llave durante el resto de la batalla. Siempre que un agente porte tu marcador de misión Llave, no puede realizar la acción <b>Correr</b> ni ser retirado y desplegado de nuevo a más de 6\" de distancia.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, mientras esté dentro de la zona de control de un agente enemigo, o si un agente amigo ya ha realizado esta acción durante la batalla."
+            }
+        ],
+        "victoy_points": "<ul><li>Al final de cada punto de inflexión después del primero, si agentes amigos controlan más marcadores de objetivo que los agentes enemigos, anotas 1 PV.</li><li>Cada vez que un agente amigo realice la acción <b>Extraer llave</b>, anotas 1 PV.</li><li>Al final de la batalla, si agentes amigos disputan tu marcador de misión Llave (o el marcador de objetivo de tu oponente si ningún agente amigo realizó la acción <b>Extraer llave</b>), anotas 1 PV; si lo controlan, anotas 2 PV en su lugar.</li></ul>",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 1,
-            "ronda_3": 1,
-            "ronda_4": 4
+                "ronda_1": 0,
+                "ronda_2": 2,
+                "ronda_3": 2,
+                "ronda_4": 4
             }
         ]
     },
-    "download": {
+    "signal_pulse": {
         "id": "7",
-        "name_es": "Descarga",
+        "name_es": "Pulso de señal",
         "action_mission": [
             {
-                "action_mission_name": "Descargar",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Se descarga un marcador central o de objetivo del oponente que controla el agente activo.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer o segundo punto de inflexión, mientras esté dentro del alcance de control de un agente enemigo o si ese marcador de objetivo ya se ha descargado durante la batalla."
+                "action_mission_name": "Dirigir señal",
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Un marcador de objetivo que controle el agente activo queda activado durante este punto de inflexión.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, mientras esté dentro de la zona de control de un agente enemigo, si un agente amigo ya ha realizado esta acción durante este punto de inflexión, o si ese marcador de objetivo ya está activado."
             }
         ],
-        "victoy_points": "<ul><li>Al final de cada punto de inflexión después del primero, si los agentes aliados controlan más marcadores de objetivo que los enemigos, obtienes 1 PV. Ignora los marcadores de objetivo descargados al determinar esto.</li></ul> <ul><li>Siempre que un agente amigo realice la acción <b>Descargar</b> durante el tercer punto de inflexión, obtendrás 1 PV.</li></ul> <ul><li>Siempre que un operativo amigo realice la acción <b>Descargar</b> durante el cuarto punto de inflexión, obtendrás 2 PV.</li></ul>",
+        "victoy_points": "<ul><li>Cada vez que un agente amigo realice la acción <b>Dirigir señal</b>, si agentes amigos controlan 2 marcadores de objetivo, anotas 1 PV; si agentes amigos controlan 3 marcadores de objetivo, anotas 2 PV en su lugar.</li><li>Al final de cada punto de inflexión después del primero, si agentes amigos controlan algún marcador de objetivo activado, anotas 1 PV.</li></ul>",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 1,
-            "ronda_3": 2,
-            "ronda_4": 3
+                "ronda_1": 0,
+                "ronda_2": 3,
+                "ronda_3": 3,
+                "ronda_4": 3
             }
         ]
     },
-    "data": {
+    "unlock_archeotech": {
         "id": "8",
-        "name_es": "Datos",
+        "name_es": "Desbloquear arqueotecnología",
         "action_mission": [
             {
-                "action_mission_name": "Recopilar datos",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Un marcador de objetivo controlado por el agente activo obtiene 1 punto de datos. Usa un dado como ficha para llevar la cuenta de los puntos de datos en ese marcador de objetivo.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, mientras esté dentro del alcance de control de un agente enemigo o si ese marcador de objetivo ya ha obtenido un punto de datos durante este punto de inflexión."
-            },
-            {
-                "action_mission_name": "Enviar datos",
-                "action_mission_cost": "1 LPA",
-                "action_mission_yes": "Eliminar todos los puntos de datos de un marcador de objetivo que controla el agente activo.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer, segundo o tercer punto de inflexión, mientras esté dentro del rango de control de un agente enemigo o si ese marcador de objetivo no tiene puntos de datos para eliminar."
+                "action_mission_name": "Introducir código",
+                "action_mission_cost": "1 PA",
+                "action_mission_yes": "Si el agente activo controla tu marcador de objetivo, retira tu ficha de Desbloqueo de él y asígnala al marcador de objetivo central o al marcador de objetivo de tu oponente.",
+                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión, ni mientras esté dentro de la zona de control de un agente enemigo."
             }
         ],
-        "victoy_points": "<ul><li>Al final del segundo y tercer punto de inflexión, si los agentes amigos han realizado más acciones de <b>Recopilar datos</b> durante ese punto de inflexión que los agentes enemigos, obtienes 1 PV.</li></ul> <ul><li>Siempre que un agente amigo realiza la acción <b>Enviar datos</b>, obtienes una cantidad de PV igual a la cantidad de puntos de datos eliminados.</li></ul>",
+        "aditional_rules": "El marcador de objetivo de cada jugador empieza la batalla con la ficha de Desbloqueo de ese jugador.",
+        "victoy_points": "<ul><li>Al final de cada punto de inflexión después del primero, si agentes amigos controlan más marcadores de objetivo que los agentes enemigos, anotas 1 PV.</li><li>La primera vez que un agente amigo realice la acción <b>Introducir código</b> durante la batalla, anotas 1 PV si asignas tu ficha de Desbloqueo al marcador de objetivo central, o 2 PV si la asignas al marcador de objetivo de tu oponente.</li><li>Al final de la batalla, si agentes amigos controlan un marcador de objetivo con tu ficha de Desbloqueo, anotas 2 PV si es el marcador de objetivo central, o 3 PV si es el marcador de objetivo de tu oponente.</li></ul>",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 1,
-            "ronda_3": 1,
-            "ronda_4": 4
+                "ronda_1": 0,
+                "ronda_2": 3,
+                "ronda_3": 3,
+                "ronda_4": 6
             }
         ]
     },
-    "reboot": {
+    "sequence_code": {
         "id": "9",
-        "name_es": "Reinicio",
-        "action_mission": [
-            {
-                "action_mission_name": "Reiniciar",
-                "action_mission_cost": "2 LPA",
-                "action_mission_yes": "Un marcador objetivo inerte que los agentes activos controlan ya no es inerte.",
-                "action_mission_no": "Un agente no puede realizar esta acción durante el primer punto de inflexión o mientras esté dentro del rango de control de un agente enemigo."
-            }
-        ],
-        "aditional_rules": "<ul><li>Al preparar la batalla, después de colocar los marcadores de objetivo, numere cada marcador de objetivo. <b>1-3</b>.</li></ul> <ul><li>Al comienzo de la fase de <b>Gambito estratégico</b>, cada jugador selecciona en secreto un marcador objetivo colocando en su mano una cantidad de dados que coincida con el número de ese marcador y luego revela simultáneamente:</li></ul> <ul><li>Si ambos jugadores seleccionaron el mismo, <b>ese</b> marcador de objetivo estará <b>inerte</b> durante este punto de inflexión.</li></ul> <ul><li>En caso contrario, el marcador objetivo que <b>ningún</b> jugador seleccionó queda <b>inerte</b> durante este punto de inflexión.</li></ul>",
-        "victoy_points": "<ul><li>Al final de cada punto de inflexión posterior al primero, por cada marcador de objetivo controlado por agentes aliados, obtienes 1 PV. <b>Ignora los marcadores de objetivo inertes</b> al determinar esto.</li></ul>",
+        "name_es": "Código de secuencia",
+        "action_mission": [],
+        "aditional_rules": "<ul><li>En el paso de preparación de cada punto de inflexión después del primero, empezando por el jugador con la iniciativa, cada jugador asigna un número de Código a su marcador de objetivo, y luego el jugador con la iniciativa asigna uno al objetivo central. Cada número de Código debe estar entre 1 y 6, y un jugador no puede asignar un número de Código que ya haya sido asignado en este punto de inflexión.</li><li>Al final de cada punto de inflexión, retira cada número de Código de los marcadores de objetivo que controlen agentes amigos y apártalo en tu Secuencia de Códigos. Luego, retira los números de Código restantes de los marcadores de objetivo (si los hay).</li></ul>",
+        "victoy_points": "Al final de la batalla, elimina cualquier número duplicado en tu Secuencia de Códigos y ordénalos de menor a mayor. Luego, anotas una cantidad de PV igual a la escalera continua más larga de números restantes. Por ejemplo, si tu Secuencia de Códigos consiste en los números 1, 6, 4, 5, 5, anotarías 3 PV.",
         "limite_puntos": [
             {
-            "ronda_1": 0,
-            "ronda_2": 2,
-            "ronda_3": 2,
-            "ronda_4": 2
+                "ronda_1": 0,
+                "ronda_2": 0,
+                "ronda_3": 0,
+                "ronda_4": 6
             }
         ]
     }
